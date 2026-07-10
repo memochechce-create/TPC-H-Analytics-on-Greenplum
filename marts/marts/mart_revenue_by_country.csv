@@ -1,0 +1,26 @@
+region,country,customers_count,orders_count,revenue
+AFRICA                   ,ETHIOPIA                 ,3991,59706,8684911531.8307
+MIDDLE EAST              ,SAUDI ARABIA             ,3894,58453,8472676397.3092
+MIDDLE EAST              ,IRAQ                     ,3917,58902,8550329960.8313
+EUROPE                   ,ROMANIA                  ,4087,61012,8843003987.9450
+ASIA                     ,JAPAN                    ,3989,59405,8647672184.4829
+AFRICA                   ,KENYA                    ,3987,58940,8554593973.9315
+EUROPE                   ,UNITED KINGDOM           ,3989,59455,8612500928.4950
+EUROPE                   ,GERMANY                  ,3974,59724,8691673715.9532
+ASIA                     ,INDONESIA                ,4081,61377,8942575217.6237
+MIDDLE EAST              ,EGYPT                    ,3972,59111,8582234483.3932
+ASIA                     ,INDIA                    ,3958,59827,8687897464.5761
+AMERICA                  ,ARGENTINA                ,3985,59547,8676014980.8927
+ASIA                     ,VIETNAM                  ,3985,60347,8770676107.5495
+AMERICA                  ,PERU                     ,3909,59018,8602170056.9440
+AFRICA                   ,MOZAMBIQUE               ,4080,61267,8892984086.0088
+AFRICA                   ,MOROCCO                  ,3957,59459,8639366583.9190
+MIDDLE EAST              ,JORDAN                   ,4025,60736,8873862546.7864
+AMERICA                  ,BRAZIL                   ,4024,60137,8757704375.3198
+EUROPE                   ,RUSSIA                   ,4089,61495,8925318302.0710
+AMERICA                  ,CANADA                   ,4006,60480,8791418888.4877
+ASIA                     ,CHINA                    ,4011,60784,8809189670.7057
+MIDDLE EAST              ,IRAN                     ,4013,59675,8678224044.8146
+EUROPE                   ,FRANCE                   ,4149,61600,8960205391.8314
+AFRICA                   ,ALGERIA                  ,3940,59622,8717014675.9961
+AMERICA                  ,UNITED STATES            ,3984,59921,8738004327.3016
